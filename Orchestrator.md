@@ -2,7 +2,7 @@
 
 Post on `/`
 
-Send a program with a specific language to attempt to solve a challenge.
+Submit a program with a specific language to attempt to solve a challenge.
 
 
 | Parameters | Description | Extra information |
