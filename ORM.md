@@ -8,7 +8,7 @@ Return the challenge with id
 
 Post on `/challenge/`
 
-Add a challenge with id
+Add a challenge with the following parameters
 
 | Parameters | Description | Extra information |
 |---|---|---|
