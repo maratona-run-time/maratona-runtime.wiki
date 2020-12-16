@@ -1,6 +1,6 @@
 # Orchestrator
 
-Post on /
+Post on `/`
 
 Send a program with a specific language to attempt to solve a challenge.
 
