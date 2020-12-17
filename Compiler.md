@@ -1,5 +1,7 @@
 # Compiler
 
+Compiler is used by the Verdict.
+
 Post on `/`
 
 Return a binary file of the compiled program.
