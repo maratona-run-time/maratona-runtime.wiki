@@ -1,3 +1,3 @@
 <div class="footer">
-&copy; MarT
+&copy; MaRT
 </div>
