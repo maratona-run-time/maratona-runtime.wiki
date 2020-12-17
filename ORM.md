@@ -2,15 +2,15 @@
 
 ## API
 
-Get on `/challenge/<id>`
+Get on `/challenge/<id>`.
 
-Return the challenge with id
+Return the challenge with id.
 
 ***
 
-Post on `/challenge/`
+Post on `/challenge/`.
 
-Add a challenge with the following parameters
+Create a challenge.
 
 | Parameters | Description | Extra information |
 |---|---|---|
