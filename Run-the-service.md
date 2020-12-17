@@ -1,7 +1,7 @@
 # Run the Service
 
 ## Docker Compose - V1
-Inside the project directory do:
+Inside the project directory run the command below to run the service
 ```bash
 docker-compose up
 ```
