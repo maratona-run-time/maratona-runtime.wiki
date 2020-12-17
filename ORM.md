@@ -4,6 +4,8 @@ The Object-relational mapping, a.k.a ORM, will be an API that return the objects
 
 ## API
 
+### Challenge
+
 Get on `/challenge/<id>`.
 
 Return the challenge with id.
