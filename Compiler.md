@@ -2,6 +2,8 @@
 
 Compiler is used by the Verdict.
 
+## API
+
 Post on `/`
 
 Return a binary file of the compiled program.
