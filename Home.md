@@ -1,8 +1,8 @@
 Welcome to the Maratona-Runtime wiki!
 
-In this wiki, we will describe technical information on how to use each of the microservices and more information about their API.
-
 To run the system, you will need to create an challenge using the ORM and submit a code using the Orchestrator.
+
+In this wiki, we will describe technical information on how to use each of the microservices and about their API.
 
 # Microservices
 [ORM](https://github.com/maratona-run-time/Maratona-Runtime/wiki/ORM)  
