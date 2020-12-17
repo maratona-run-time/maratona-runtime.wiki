@@ -5,6 +5,7 @@
 
 # Tutorial
 * [Create and submit a challenge][create-and-submit-a-challenge]
+
 [create-and-submit-a-challenge]: https://github.com/maratona-run-time/Maratona-Runtime/wiki/CreateAndSubmitAChallenge
 
 # Microservices
