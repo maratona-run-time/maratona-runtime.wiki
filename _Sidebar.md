@@ -4,8 +4,9 @@
 [home]: https://github.com/maratona-run-time/Maratona-Runtime/wiki/Home
 
 # Tutorial
+* [Run the service][run-the-service]
 * [Create and submit a challenge][create-and-submit-a-challenge]
-
+[run-the-service]: https://github.com/maratona-run-time/Maratona-Runtime/wiki/RunTheService
 [create-and-submit-a-challenge]: https://github.com/maratona-run-time/Maratona-Runtime/wiki/CreateAndSubmitAChallenge
 
 # Microservices
