@@ -8,6 +8,12 @@
 * [Compiler][compiler]
 * [Executor][executor]
 
+# Models
+* [Models][models]
+
+# Utilities
+* [Utilities][utilities]
+
 # Profile
 * [AppArmor][apparmor]
 
