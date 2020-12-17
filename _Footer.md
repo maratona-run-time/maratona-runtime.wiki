@@ -1,5 +1,4 @@
 <div class="footer">
-&copy; [MaRT][mart]
+&copy; [MaRT](https://github.com/maratona-run-time/Maratona-Runtime)
 </div>
 
-[mart]: https://github.com/maratona-run-time/Maratona-Runtime
