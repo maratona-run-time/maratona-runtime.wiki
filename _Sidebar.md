@@ -4,7 +4,8 @@
 [home]: https://github.com/maratona-run-time/Maratona-Runtime/wiki/Home
 
 # Tutorial
-* [Create and submit a challenge][create-and-submit]
+* [Create and submit a challenge][create-and-submit-a-challenge]
+[create-and-submit-a-challenge]: https://github.com/maratona-run-time/Maratona-Runtime/wiki/CreateAndSubmitAChallenge
 
 # Microservices
 * [ORM][orm]
