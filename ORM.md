@@ -1,5 +1,7 @@
 # ORM
 
+The Object-relational mapping, a.k.a ORM, will be an API that return the objects information inside the database.
+
 ## API
 
 Get on `/challenge/<id>`.
