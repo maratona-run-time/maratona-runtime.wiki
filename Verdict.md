@@ -1,4 +1,8 @@
 # Verdict
+
+Verdict is used by Orchestrator.
+
+## API
 Post on `/`
 
 Return the verdict of the process of compiling and executing.
