@@ -1,5 +1,9 @@
 # Home
 * [Home][home]
+[home]: https://github.com/maratona-run-time/Maratona-Runtime/wiki/Home
+
+# Tutorial
+* [Create and submit a challenge][create-and-submit]
 
 # Microservices
 * [ORM][orm]
@@ -18,7 +22,7 @@
 * [AppArmor][apparmor]
 
 
-[home]: https://github.com/maratona-run-time/Maratona-Runtime/wiki/Home
+
 [orm]: https://github.com/maratona-run-time/Maratona-Runtime/wiki/ORM
 [orchestrator]: https://github.com/maratona-run-time/Maratona-Runtime/wiki/Orchestrator
 [verdict]: https://github.com/maratona-run-time/Maratona-Runtime/wiki/Verdict
