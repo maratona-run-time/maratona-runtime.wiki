@@ -24,4 +24,6 @@
 [verdict]: https://github.com/maratona-run-time/Maratona-Runtime/wiki/Verdict
 [compiler]: https://github.com/maratona-run-time/Maratona-Runtime/wiki/Compiler
 [executor]: https://github.com/maratona-run-time/Maratona-Runtime/wiki/Executor
+[models]: https://github.com/maratona-run-time/Maratona-Runtime/wiki/Models
+[utilities]: https://github.com/maratona-run-time/Maratona-Runtime/wiki/Utilities
 [apparmor]: https://github.com/maratona-run-time/Maratona-Runtime/wiki/AppArmor
