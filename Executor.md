@@ -1,5 +1,9 @@
 # Executor
 
+Executor is used by Verdict.
+
+## API
+
 Post on `/`
 
 Return a list of status, input, output for each execution of the input in the binary file.
