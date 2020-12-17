@@ -7,8 +7,8 @@
 * [Run the service][run-the-service]
 * [Create and submit a challenge][create-and-submit-a-challenge]
 
-[run-the-service]: https://github.com/maratona-run-time/Maratona-Runtime/wiki/RunTheService
-[create-and-submit-a-challenge]: https://github.com/maratona-run-time/Maratona-Runtime/wiki/CreateAndSubmitAChallenge
+[run-the-service]: https://github.com/maratona-run-time/Maratona-Runtime/wiki/Run-the-service
+[create-and-submit-a-challenge]: https://github.com/maratona-run-time/Maratona-Runtime/wiki/Create-and-submit-a-challenge
 
 # Microservices
 * [ORM][orm]
