@@ -6,10 +6,11 @@
 # Tutorial
 * [Run the service][run-the-service]
 * [Create and submit a challenge][create-and-submit-a-challenge]
-* [Setting up ingress][https://github.com/maratona-run-time/maratona-runtime/wiki/Setting-up-Ingress]
+* [Setting up ingress][setting-up-ingress]
 
 [run-the-service]: https://github.com/maratona-run-time/Maratona-Runtime/wiki/Run-the-service
 [create-and-submit-a-challenge]: https://github.com/maratona-run-time/Maratona-Runtime/wiki/Create-and-submit-a-challenge
+[setting-up-ingress]: https://github.com/maratona-run-time/maratona-runtime/wiki/Setting-up-Ingress
 
 # Microservices
 * [ORM][orm]
